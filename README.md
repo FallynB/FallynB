@@ -1,38 +1,40 @@
-# Hello, I'm Fallyn Buckner 👋🏾
+# Hello, I'm Fallyn Buckner 👾
 
-## 🛡️ Aspiring Security Professional | IT Security Analyst
-
-### About Me
-Technology has always been a passion of mine. Over the past two years, I've developed a particular interest in cybersecurity. As a naturally curious and analytical person, I find this field especially compelling. What draws me to cybersecurity is the opportunity to be proactive in software design. I'm excited by the prospect of protecting critical systems as technology becomes increasingly intertwined with various aspects of life. This domain allows me to combine my love for tech with my desire to make a meaningful impact. I'm motivated by the opportunity to safeguard the digital infrastructure that our society increasingly relies upon.
+##  Cloud Security Engineer 
+I’m a Cloud Security Engineer with a background in data science and a technical focus on infrastructure as code, security automation, and cloud security posture management.
 
 ### 🚀 Current Focus
 
-- 🎓 Serving as President of the Cybersecurity Club
-- 🏗️ Developing a secure-by-design application as a learning platform for club members
-- 🤝 Open to collaborations that enhance my security expertise
-- ☁️ Exploring cloud technologies and their security implications
-- 🔧 Streamlining workflows through automation and tool development
+- ☁️ Cloud security engineering and infrastructure as code
+- 🤖 Practical uses of AI and automation in security workflows
 
-### 💼 Experience & Projects
+### 💼 Experience
 
-#### Engineering Intern: DevOps
-- Developed a web application for real-time visualization of CI/CD pipeline metrics
-- Gained proficiency in containerization technologies, particularly Docker
+**Cloud Security Engineer** | Financial Services | *2026 – Present*
+- Work across cloud security, automation, and engineering standards
+- Joined full time after interning with the team
 
-#### IT Security Analyst
-- Engineered a Kali Linux-based system for identifying and rectifying Windows file share permissions
-- Conducted comprehensive analysis of detection logs using Microsoft Defender, Azure, Spur, and Duo
-- Compiled detailed reports on Indicators of Compromise (IoCs) for stakeholder action
+**IT Security Analyst** | Higher Education | *2023 – 2026*
+- Supported threat detection, incident reporting, and compliance efforts
+- Built internal tooling to improve network security
 
-#### Tech Fellow: Paragon Policy
-- Formulated recommendations to improve accessibility processes in local government
-- Balanced stakeholder needs while ensuring compliance with Section 508 and ADA guidelines
+**Engineering Intern** | Security Technology | *2024*
+- Built a Python web app for visualizing CI/CD pipeline metrics and created Docker images for deployments
 
-#### CodePath Technical Interview Prep and Tech Fellow
-- Led intermediate cybersecurity courses (CYB102), focusing on Splunk for log analysis
-- Facilitated hands-on Wireshark sessions to enhance students' network security skills
+**Cybersecurity Tech Fellow** | CodePath | *2023 – 2024*
+- Led an intermediate cybersecurity course covering log analysis and network security
 
-### 🛠️ Technical Proficiencies
+**Engineering Assistant** | Defense Technology | *2021 – 2022*
+- Built hardware components for a sensor-integrated computer system
+- Created an image-to-binary conversion project in MATLAB and trained in C++ and Python
+
+### 🔬 Projects & Community
+
+- **Zeus Malware Analysis:** Studying how the Zeus trojan affects system resources, using an AWS sandbox and statistical analysis to look for infection patterns
+- **[The Claremont Cybersecurity Club](https://github.com/cmc-cyberclub/claremont-cybersecurity-club):** Founder and former president
+- **Paragon Policy Fellowship:** Researched ways to improve how local government handles accessibility requests
+
+### 🛠️ Skills
 
 <p align="left">
 <a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a>
@@ -40,40 +42,18 @@ Technology has always been a passion of mine. Over the past two years, I've deve
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
 </p>
 
-- Kali Linux
-- Bash Scripting
-- Microsoft Defender
-- Azure
-- Spur and Duo
-- Splunk for Log Analysis
-- Wireshark
-- Web Application Development
+- **Security:** Cloud security, log analysis, system hardening, malware analysis
+- **Engineering:** Python, Bash, Linux, Docker, infrastructure as code
+- **Data:** Statistical inference, machine learning
 
 ### 🎓 Education
 
-#### 🏫 Claremont McKenna College
-**BA, Data Science** | 📍 Claremont, CA | *Expected Graduation: May 2026*
-- 🏅 St. Dennis Scholar (Quantitative Focus)
-- 📚 Relevant Coursework: 
-  - 📐 Calculus I, Calculus III
-  - 📊 Linear Algebra
-  - 💻 Data Structures and Algorithms
-  - 📊 Foundations of Data Science
-
-#### 🏫 Lane Technical High School
-**High School Diploma, Computer Science Concentration** | 📍 Chicago, IL | *Graduated: June 2022*
-- 🎖️ Magna Cum Laude, GPA: 4.51/5.0
-- 📚 Relevant Coursework:
-  - 💻 Honors Exploring Computer Science
-  - 🖥️ Honors Human Computer Interaction I
-  - 🔒 Honors Introduction to Cybersecurity
-  - 👨‍💻 AP Computer Science
+- **Georgia Institute of Technology:** M.S. in Cybersecurity, *expected 2028*
+- **Claremont McKenna College:** B.A. in Data Science, *2026*
 
 ### 🌐 Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/fallyn-buckner/)
 - [Personal Website](https://fallwritescode.com/)
-- [The Claremont Cybersecurity Club](https://github.com/cmc-cyberclub/claremont-cybersecurity-club)
----
 
-Committed to advancing cybersecurity practices and fostering a more secure digital ecosystem.
+---
